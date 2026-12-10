@@ -1,5 +1,7 @@
 # INFRAESTRUCTURA, SISTEMAS, REDES Y COMPUTACIÓN EN LA NUBE
 
+https://andresfelipeoq.github.io/Infraestructura-y-Redes/
+
 Página web educativa sobre infraestructura, sistemas, redes y computación en la nube.
 
 **Docente:** Ingeniero de Software Andres Felipe Osorio Quintero
@@ -33,13 +35,4 @@ Etiquetas: `header`, `nav`, `main`, `section`, `article`, `footer`, `h1`, `h2`, 
 - Funciones: `abrir()`, `escribir()`, `ejecutar()`, `dibujar()`, `esc()`, `limpiar()`
 - Métodos: `map`, `forEach`, `addEventListener`, `querySelectorAll`, `classList.toggle`, `setTimeout`
 
-## Estructura
-```
-index.html
-styles.css
-script.js
-README.md
-```
 
-## Uso
-Descargar o clonar el repositorio y abrir `index.html` en el navegador.
