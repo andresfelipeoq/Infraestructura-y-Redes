@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INFRAESTRUCTURA, SISTEMAS, REDES Y COMPUTACIÓN EN LA NUBE</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progreso"></div>
+<nav>
+  <strong>Ing. Andres Felipe Osorio Quintero</strong>
+  <a href="#intro">Introducción</a><a href="#modulos">Unidades</a><a href="#cierre">Conclusión</a>
+</nav>
+<header>
+  <canvas id="red" aria-hidden="true"></canvas>
+  <h1>INFRAESTRUCTURA, SISTEMAS, REDES Y COMPUTACIÓN EN LA NUBE</h1>
+  <p class="escribe"><span id="escritura"></span></p>
+  <p>Docente: Ingeniero de Software Andres Felipe Osorio Quintero</p>
+  <a class="boton" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos</a>
+  <div class="terminal">
+    <div id="pantalla" aria-live="polite">Terminal de práctica. Escribe un comando o toca un botón.</div>
+    <div class="comandos"><button>ls</button><button>git status</button><button>docker ps</button><button>ping</button><button>deploy</button></div>
+    <input id="comando" placeholder="Escribe ayuda y presiona Enter" aria-label="Comando">
+  </div>
+</header>
+<main>
+  <section id="intro">
+    <h2>Introducción</h2>
+    <p>La infraestructura tecnológica reúne los recursos físicos, virtuales y lógicos que ejecutan aplicaciones, almacenan información, conectan dispositivos y mantienen operativos los servicios digitales: sistemas operativos, servidores, redes, virtualización, contenedores, automatización y nube.</p>
+    <p>Su evolución transforma la administración informática. Las organizaciones usan infraestructuras distribuidas, servicios administrados, automatización y seguridad avanzada para garantizar disponibilidad, rendimiento y continuidad operativa.</p>
+  </section>
+  <section id="modulos">
+    <h2>Unidades</h2>
+    <div class="controles">
+      <input id="buscar" type="search" placeholder="Buscar un tema" aria-label="Buscar un tema">
+      <button id="todos" class="boton">Abrir todas</button>
+    </div>
+    <div id="lista"></div>
+    <p id="vacio" hidden>No hay temas con ese nombre. Prueba con otra palabra.</p>
+  </section>
+  <section id="cierre">
+    <h2>Conclusión</h2>
+    <p>Linux administra sistemas; Git y GitHub facilitan la colaboración; Docker y Kubernetes ejecutan aplicaciones en contenedores; CI/CD automatiza el despliegue; AWS y los modelos de nube aportan recursos escalables.</p>
+    <p>Redes, servidores, tecnologías web, OSI, TCP/IP y protocolos explican la comunicación entre sistemas. La seguridad, la virtualización y la infraestructura como código fortalecen entornos modernos, automatizados y confiables.</p>
+    <a class="boton" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos</a>
+  </section>
+</main>
+<footer>Ingeniero de Software Andres Felipe Osorio Quintero · <a href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">YouTube</a></footer>
+<script src="script.js"></script>
+</body>
+</html>

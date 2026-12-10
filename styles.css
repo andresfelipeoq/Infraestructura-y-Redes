@@ -1,0 +1,52 @@
+:root{--bosque:#00662b;--negro:#050806;--verde-medio:#00a847;--verde:#2cff7a;--blanco:#fff;--niebla:#f1f8f3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:1.08rem/1.65 "Source Sans 3",system-ui,sans-serif;background:var(--niebla);color:var(--negro)}
+h1,h2,.titulo,nav strong{font-family:"Chakra Petch",system-ui,sans-serif}
+#progreso{position:fixed;top:0;left:0;height:5px;width:0;background:var(--verde);z-index:3}
+nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:1rem;padding:.8rem 5%;background:var(--negro);color:var(--blanco)}
+nav strong{margin-right:auto}
+a{color:inherit}
+nav a{text-decoration:none}
+nav a:hover{color:var(--verde)}
+header{position:relative;overflow:hidden;text-align:center;color:var(--blanco);padding:4rem 5%;background:var(--negro)}
+h1{font-size:clamp(1.7rem,4.5vw,3.2rem);line-height:1.2;max-width:1000px;margin:0 auto 1rem;overflow-wrap:anywhere;animation:entrar 1s both}
+.sub{color:var(--verde);font-weight:600;margin:1rem 0}
+.escribe{min-height:2em;font-size:1.35rem}
+.escribe span{border-right:3px solid var(--verde)}
+.boton{display:inline-block;margin:1rem 0;padding:.8rem 1.4rem;border:0;border-radius:8px;background:var(--verde);color:var(--negro);font:600 1rem "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.boton:hover{transform:translateY(-3px);box-shadow:0 8px 20px #2cff7a66}
+main{max-width:960px;margin:auto;padding:0 5%}
+section{padding:3rem 0}
+h2{font-size:2.2rem;color:var(--bosque);margin-bottom:1rem}
+section>p{margin-bottom:1rem}
+.controles{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+input{flex:1;min-width:200px;padding:.8rem;border:2px solid var(--verde-medio);border-radius:8px;font:inherit}
+.modulo{margin:.8rem 0;background:var(--blanco);border-radius:12px;border-left:8px solid var(--bosque);overflow:hidden;transition:border-color .3s}
+.modulo.abierto{border-color:var(--verde)}
+.titulo{display:flex;justify-content:space-between;width:100%;padding:1.1rem 1.3rem;border:0;background:none;color:var(--bosque);font-size:1.25rem;text-align:left;cursor:pointer}
+.titulo::after{content:"+";font-size:1.7rem;line-height:1;transition:transform .35s}
+.abierto .titulo::after{transform:rotate(135deg)}
+.panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:.45s}
+.abierto .panel{grid-template-rows:1fr;visibility:visible}
+.panel>div{overflow:hidden;min-height:0}
+.contenido{padding:0 1.3rem 1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+.chips span{padding:.2rem .8rem;border-radius:20px;background:var(--niebla);animation:entrar .5s both}
+.futuro{padding:1rem;border-radius:8px;background:#e3ffec}
+pre{margin-top:1rem;padding:1rem;border-radius:8px;background:var(--negro);color:#7dffa8;overflow-x:auto;font-size:.95rem}
+.salida{padding:.8rem;border:2px dashed var(--verde-medio);border-radius:8px;white-space:pre-wrap;animation:entrar .4s both}
+footer{text-align:center;padding:2rem 5%;background:var(--negro);color:var(--blanco)}
+:focus-visible{outline:3px solid var(--verde-medio);outline-offset:2px}
+@keyframes entrar{from{opacity:0;transform:translateY(20px)}}
+@media(max-width:600px){@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#red{position:absolute;inset:0;width:100%;height:100%;opacity:.35;pointer-events:none}
+header>:not(canvas){position:relative}
+.terminal{max-width:700px;margin:1.5rem auto 0;padding:1rem;border:1px solid var(--verde);border-radius:12px;background:#000d;text-align:left;font-family:Consolas,monospace;box-shadow:0 0 30px #2cff7a33}
+#pantalla{height:150px;overflow-y:auto;white-space:pre-wrap;color:var(--verde)}
+.comandos,.capas{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
+.comandos button,.capas button{padding:.4rem .9rem;border:1px solid var(--verde-medio);border-radius:6px;background:var(--negro);color:var(--verde);cursor:pointer}
+.terminal input{width:100%;background:var(--negro);color:var(--blanco)}
+.capas{flex-direction:column}
+.capas button{text-align:left;transition:padding .25s}
+.capas button:hover,.capas button.activo{padding-left:2rem;background:var(--verde);color:var(--negro)}
