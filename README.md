@@ -5,6 +5,7 @@ https://andresfelipeoq.github.io/Infraestructura-y-Redes/
 Página web educativa sobre infraestructura, sistemas, redes y computación en la nube.
 
 **Docente:** Ingeniero de Software Andres Felipe Osorio Quintero
+
 **Cursos:** [YouTube - TecnicosUdeCaldas](https://www.youtube.com/@TecnicosUdeCaldas)
 
 ## Contenido
