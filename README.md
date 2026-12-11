@@ -21,7 +21,7 @@ Introducción, 20 unidades desplegables (Linux, Git, GitHub, Docker, Kubernetes,
 - Efecto de escritura, barra de progreso y animaciones
 - Diseño adaptable a celular, tableta y computador
 
-## Tecnologías
+
 ### HTML5
 Etiquetas: `header`, `nav`, `main`, `section`, `article`, `footer`, `h1`, `h2`, `p`, `a`, `button`, `input`, `canvas`, `div`, `ol`, `li`, `pre`, `code`. Atributos: `aria-expanded`, `aria-live`, `data-i`.
 
